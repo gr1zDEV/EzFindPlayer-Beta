@@ -1,0 +1,16 @@
+name: EZFindPlayer
+main: org.ezinnovations.ezfindplayer.EZFindPlayer
+version: 1.0.0
+api-version: '1.21'
+author: EZInnovations
+commands:
+  findplayer:
+    description: Find an online player and show the world they are in.
+    usage: /findplayer <player>
+    aliases:
+      - fp
+    permission: ezfindplayer.use
+permissions:
+  ezfindplayer.use:
+    description: Allows use of /findplayer and /fp.
+    default: true
